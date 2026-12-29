@@ -1,0 +1,12 @@
+TAM GO CO VUA / CO TUONG khoi index.html ngay 2026-12-30 (theo yeu cau chu).
+Khoi phuc: dan lai cac dong duoi day vao dung cho trong index.html.
+
+1) product-dropdown (ngay sau <a href="/request-tool/">Tool riêng</a>):
+<a href="/co-vua/">Cờ Vua 3D</a><a href="/co-tuong/">Cờ Tướng 3D</a>
+
+2) brand-marquee, MOI ban copy (chen sau pill DucDrop, 2 cho):
+<a class="brand-pill" href="/co-vua/"><span class="ico">♟</span>Cờ Vua 3D <small>Chơi ngay</small></a>
+<a class="brand-pill" href="/co-tuong/"><span class="ico">帥</span>Cờ Tướng 3D <small>Chơi ngay</small></a>
+
+3) JS patchHeaderLang, cuoi dong dd[...] :
+ if(dd[5]) dd[5].textContent=lang==='en'?'3D Chess':'Cờ Vua 3D';
